@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News - Fahima Islam</title>
+    <meta name="description" content="News and milestones of Fahima Islam: papers, presentations, awards, certificates and service.">
+    <meta name="author" content="Fahima Islam">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="News - Fahima Islam">
+    <meta property="og:description" content="News and milestones of Fahima Islam: papers, presentations, awards, certificates and service.">
+    <meta property="og:url" content="https://fahimaislam2022.github.io/">
+    <meta property="og:image" content="https://fahimaislam2022.github.io/Resources/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="site-title">
+                <a href="index.html">Fahima's Homepage</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="news.html" class="active" aria-current="page">News</a></li>
+                <li><a href="Files/Fahima_Islam_CV.pdf" target="_blank" rel="noopener">CV</a></li>
+                <li><a href="publications.html">Publication</a></li>
+                <li><a href="research.html">Research</a></li>
+                <li><a href="Experience.html">Experience</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Left Column - Fixed Profile Section (identical on every page) -->
+        <div class="left-column">
+            <section class="profile-section">
+                <img src="Resources/profile.webp" alt="Portrait of Fahima Islam" width="200" height="200">
+                <div class="profile-header">
+                    <h1 class="profile-name">Fahima Islam</h1>
+                    <div class="profile-title">Research Assistant @ Elite Research Lab &amp; CSE Graduate, AIUB</div>
+                    <div class="profile-subtitle">Trustworthy Healthcare AI · VLMs · LLMs</div>
+                </div>
+                <div class="profile-links">
+                    <ul class="link-list">
+                        <li>
+                            <a href="https://www.aiub.edu/" target="_blank" rel="noopener">
+                                <span class="link-icon"><i class="fas fa-location-dot" style="color:#000;"></i></span>
+                                <span>American International University-Bangladesh</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.google.com/maps/place/Dhaka,+Bangladesh" target="_blank" rel="noopener">
+                                <span class="link-icon"><i class="fas fa-location-dot" style="color:#000;"></i></span>
+                                <span>Dhaka, Bangladesh</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:fahimaislam1812@gmail.com">
+                                <span class="link-icon"><i class="fas fa-envelope" style="color:#000;"></i></span>
+                                <span>Email</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/in/fahima-islam-a375a7263" target="_blank" rel="noopener">
+                                <span class="link-icon"><i class="fab fa-linkedin" style="color:#0A66C2;"></i></span>
+                                <span>LinkedIn</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/fahimaislam2022" target="_blank" rel="noopener">
+                                <span class="link-icon"><i class="fab fa-github"></i></span>
+                                <span>GitHub</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://orcid.org/0009-0003-4369-8170" target="_blank" rel="noopener">
+                                <span class="link-icon"><i class="fab fa-orcid" style="color:#A6CE39;"></i></span>
+                                <span>ORCID</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.researchgate.net/profile/Fahima-Islam-8" target="_blank" rel="noopener">
+                                <span class="link-icon"><i class="fab fa-researchgate" style="color:#00CCBB;"></i></span>
+                                <span>ResearchGate</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Highlighted News Section under Profile -->
+            <section class="News-under-profile">
+                <h2 class="section-title">📰 Highlighted News</h2>
+                <article class="news-card">
+                    <a href="news.html#thesis-poster-award"><h5>🏆 Best Thesis Poster Award in AI/ML in Medical Imaging, AIUB</h5></a>
+                </article>
+                <article class="news-card">
+                    <a href="news.html#icetol-2026"><h5>📢 Presented at IEEE SPICSCON 2026 and ICETOL 2026 (Bremen)</h5></a>
+                </article>
+                <article class="news-card">
+                    <a href="news.html#thesis-vciba"><h5>🧾 Thesis submitted to Visual Computing for Industry, Biomedicine, and Art (Springer, Q1)</h5></a>
+                </article>
+            </section>
+        </div>
+
+        <!-- Right Column - News Content -->
+        <div class="right-column">
+            <h2 class="section-title">📰 News &amp; Milestones</h2>
+            <div class="news-feed" id="news-feed">
+                <!-- News articles are rendered from the list below -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal -->
+    <div id="news-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <span class="close-btn" role="button" tabindex="0" aria-label="Close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title"></h2>
+            <div class="article-meta" id="modal-meta"></div>
+            <div class="article-tags" id="modal-tags"></div>
+            <div class="article-content" id="modal-content"></div>
+            <div class="article-links" id="modal-links"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>© <span id="year">2026</span> Fahima Islam. All rights reserved.</p>
+    </footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+
+    <script>
+        // To add news: copy one object to the top of this list and edit it.
+        const articles = [
+    {
+        "id": "thesis-vciba",
+        "title": "Thesis Submitted to Springer VCIBA (Q1)",
+        "meta": "Visual Computing for Industry, Biomedicine, and Art | Dec 2026",
+        "tags": [
+            "#Thesis",
+            "#VLM",
+            "#Hallucination",
+            "#Endoscopy"
+        ],
+        "shortContent": "Submitted my undergraduate thesis on reducing VLM hallucination in gastrointestinal endoscopy to a Springer Q1 journal.",
+        "fullContent": "<p><strong>Mitigating Hallucination in Vision Language Models for Gastrointestinal Endoscopy via Classifier Grounded Re-prompting</strong>.</p><p>My undergraduate thesis at AIUB was submitted to <em>Visual Computing for Industry, Biomedicine, and Art</em> (Springer, Q1) in December 2026 and is currently under review.</p>",
+        "thumbnail": "Resources/news-thesis-vciba.webp",
+        "image": null,
+        "links": [
+            {
+                "text": "Details",
+                "url": "research.html#cgr-thesis"
+            }
+        ]
+    },
+    {
+        "id": "bsc-complete",
+        "title": "Completed B.Sc. in Computer Science and Engineering",
+        "meta": "American International University-Bangladesh (AIUB) | Sep 2026",
+        "tags": [
+            "#Graduation",
+            "#CSE",
+            "#AIUB"
+        ],
+        "shortContent": "Completed my B.Sc. in CSE at AIUB with a CGPA of 3.95/4.00, majoring in Information Systems.",
+        "fullContent": "<p><strong>B.Sc. in Computer Science and Engineering — AIUB</strong>.</p><p>Completed the degree (Jan 2023 – Sep 2026) with a <strong>CGPA of 3.95/4.00</strong>, majoring in Information Systems (Introduction to Data Science; Data Warehouse and Data Mining; Computer Vision and Pattern Recognition; Machine Learning). I received six Dean's List recognitions.</p>",
+        "thumbnail": "Resources/news-bsc-complete.webp",
+        "image": null,
+        "links": [
+            {
+                "text": "Website",
+                "url": "https://www.aiub.edu/"
+            }
+        ]
+    },
+    {
+        "id": "icetol-2026",
+        "title": "Presented at ICETOL 2026 in Bremen, Germany",
+        "meta": "Bremen, Germany | 17–20 Aug 2026",
+        "tags": [
+            "#ICETOL",
+            "#GenerativeAI",
+            "#Education",
+            "#Conference"
+        ],
+        "shortContent": "Presented our full paper on generative AI tools and student engagement at the 6th International Conference on Educational Technology and Online Learning.",
+        "fullContent": "<p><strong>ICETOL 2026 — Paper Presentation</strong>.</p><p>Presented <em>Enhancing Student Engagement Using Generative AI Tools in Online Learning Environments</em> (T. Ahmed, B. Das, F. Islam, A. Nahar) at the 6th International Conference on Educational Technology and Online Learning, Bremen, Germany. The paper appears in the Full Paper Proceedings, pp. 250–255.</p>",
+        "thumbnail": "Resources/icetol.webp",
+        "image": "Resources/icetol.webp",
+        "links": [
+            {
+                "text": "DOI",
+                "url": "https://doi.org/10.5281/zenodo.24340074"
+            },
+            {
+                "text": "Code",
+                "url": "https://github.com/fahimaislam2022/Enhancing-Student-Engagement-Using-Generative-AI-Tools-in-Online-Learning-Environments"
+            },
+            {
+                "text": "Certificate",
+                "url": "Resources/icetol.webp"
+            }
+        ]
+    },
+    {
+        "id": "spicscon-2026",
+        "title": "Presented at IEEE SPICSCON 2026",
+        "meta": "BAUET, Natore, Bangladesh | 13–14 Aug 2026",
+        "tags": [
+            "#IEEE",
+            "#SPICSCON",
+            "#ECG",
+            "#PCG",
+            "#MultimodalAI"
+        ],
+        "shortContent": "Presented Improved Deep PACFNet, a multimodal ECG–PCG model for cardiac anomaly detection, at IEEE SPICSCON 2026.",
+        "fullContent": "<p><strong>IEEE SPICSCON 2026 — Certificate of Presentation</strong>.</p><p>Presented <em>Improved Deep PACFNet: Multimodal Deep Learning for Cardiac Anomaly Detection Using Synchronized ECG–PCG Signals</em> (P. Biswas, F. Islam, S. Siddika, K. Nur) at the IEEE International Conference on Signal Processing, Information, Communication and Systems, held at Bangladesh Army University of Engineering &amp; Technology (BAUET).</p>",
+        "thumbnail": "Resources/spicscon.webp",
+        "image": "Resources/spicscon.webp",
+        "links": [
+            {
+                "text": "Code",
+                "url": "https://github.com/fahimaislam2022/Lightweight-Dual-Modal-ECG-PCG"
+            },
+            {
+                "text": "Certificate",
+                "url": "Resources/spicscon.webp"
+            }
+        ]
+    },
+    {
+        "id": "compas-2026",
+        "title": "Paper Accepted for Oral Presentation at IEEE COMPAS 2026",
+        "meta": "IEEE COMPAS 2026 | 2026",
+        "tags": [
+            "#IEEE",
+            "#BrainTumor",
+            "#MRI",
+            "#Attention"
+        ],
+        "shortContent": "CerebriLite-CAM, a lightweight interpretable attention network for brain tumor MRI classification, was accepted for oral presentation.",
+        "fullContent": "<p><strong>CerebriLite-CAM: A Lightweight Interpretable Attention Network for Brain Tumor Classification from MRI</strong>.</p><p>Authors: Fahima Islam, Sinthia Siddika, Protik Biswas, Al Rafat Khandoker, Syed Sabit Hossain, Tanvir Ahmed.</p><p>Accepted for oral presentation at the 3rd IEEE International Conference on Computing, Applications and Systems (COMPAS 2026). The model combines MobileNetV2 with CBAM channel and spatial attention.</p>",
+        "thumbnail": "Resources/news-compas-2026.webp",
+        "image": null,
+        "links": [
+            {
+                "text": "Code",
+                "url": "https://github.com/fahimaislam2022/MobileNetV2-CBAM-brain-MRI-classifier"
+            },
+            {
+                "text": "Details",
+                "url": "publications.html#cerebrilite-cam"
+            }
+        ]
+    },
+    {
+        "id": "icca-2026",
+        "title": "Paper on Diagnostic Leakage in PCOS Prediction Accepted at ICCA 2026",
+        "meta": "ICCA 2026 | 2026",
+        "tags": [
+            "#DatasetAudit",
+            "#Leakage",
+            "#PCOS",
+            "#TrustworthyAI"
+        ],
+        "shortContent": "The Follicle Count Paradox, measuring diagnostic leakage in AI-driven PCOS prediction, was accepted at the 4th International Conference on Computing Advancements.",
+        "fullContent": "<p><strong>The Follicle Count Paradox: Measuring Diagnostic Leakage in AI-Driven PCOS Prediction</strong>.</p><p>Authors: Sk. Md. Asif Newaz, Fahima Islam, Shraboni Biswas Naboni, Md Kishor Morol, Nafiz Fahad, Dip Nandi, Moinul Hossain.</p><p>Accepted for presentation at the 4th International Conference on Computing Advancements (ICCA 2026).</p>",
+        "thumbnail": "Resources/news-icca-2026.webp",
+        "image": null,
+        "links": [
+            {
+                "text": "Details",
+                "url": "publications.html#follicle-count-paradox"
+            }
+        ]
+    },
+    {
+        "id": "iecbes-2026",
+        "title": "Liver Ultrasound Segmentation Paper Accepted at IEEE-EMBS IECBES 2026",
+        "meta": "IEEE-EMBS IECBES 2026 | 2026",
+        "tags": [
+            "#Segmentation",
+            "#Ultrasound",
+            "#Lightweight",
+            "#IEEE"
+        ],
+        "shortContent": "DeepLabNet, a lightweight liver ultrasound segmentation model with Haar frequency fusion, was accepted at IECBES 2026.",
+        "fullContent": "<p><strong>DeepLabNet: Lightweight Liver Ultrasound Segmentation via Haar Frequency Fusion and Entropy Guided Boundary Refinement</strong>.</p><p>Authors: Sinthia Siddika, Protik Biswas, Fahima Islam, Tanvir Ahmed, Rifath Mahmud, Syeda Tasnim.</p><p>Accepted at the 2026 IEEE-EMBS Conference on Biomedical Engineering and Sciences (IECBES 2026); final version submitted.</p>",
+        "thumbnail": "Resources/news-iecbes-2026.webp",
+        "image": null,
+        "links": [
+            {
+                "text": "Details",
+                "url": "publications.html#deeplabnet"
+            }
+        ]
+    },
+    {
+        "id": "icoste-2026",
+        "title": "Federated Learning Paper Accepted at IEEE i-COSTE 2026",
+        "meta": "IEEE i-COSTE 2026 | 2026",
+        "tags": [
+            "#FederatedLearning",
+            "#Security",
+            "#MedicalImaging",
+            "#IEEE"
+        ],
+        "shortContent": "A conflict-aware, trust-based aggregation method for poisoning-resistant federated medical image classification was accepted at IEEE i-COSTE 2026.",
+        "fullContent": "<p><strong>Conflict Aware Trust-Based Aggregation for Poisoning Resistant Federated Medical Image Classification</strong>.</p><p>Authors: Tawfiqul Hasan, Sultanul Arifeen Hamim, Muhammad Firoz Mridha, Sumaiya Sultana Tarin, Jannatuil Ferdouse Jannat, Fahima Islam.</p><p>Accepted at IEEE i-COSTE 2026; camera-ready submitted.</p>",
+        "thumbnail": "Resources/news-icoste-2026.webp",
+        "image": null,
+        "links": [
+            {
+                "text": "Details",
+                "url": "publications.html#trust-aggregation"
+            }
+        ]
+    },
+    {
+        "id": "icasf-2027",
+        "title": "Thyroid Nodule Classification Paper Accepted at ICASF 2027",
+        "meta": "Abu Dhabi University, UAE | ICASF 2027",
+        "tags": [
+            "#Thyroid",
+            "#Ultrasound",
+            "#Lightweight",
+            "#Robustness"
+        ],
+        "shortContent": "LiteRCF-Net, a 3.43M-parameter marker-robust thyroid nodule classifier, was accepted at the 4th International Conference on Advancing Sustainable Futures.",
+        "fullContent": "<p><strong>Marker Robust Thyroid Nodule Classification via Lightweight Lesion Context Frequency Fusion with Consistency Learning</strong>.</p><p>Authors: Sinthia Siddika, Protik Biswas, Fahima Islam, Farzana Bente Alam, Afsah Sharmin, Afroza Nahar.</p><p>Accepted for presentation at ICASF 2027, Abu Dhabi University, UAE.</p>",
+        "thumbnail": "Resources/news-icasf-2027.webp",
+        "image": null,
+        "links": [
+            {
+                "text": "Details",
+                "url": "publications.html#literc-net"
+            }
+        ]
+    },
+    {
+        "id": "thesis-poster-award",
+        "title": "Award: AIUB Best Thesis Poster in AI/ML in Medical Imaging",
+        "meta": "AIUB | Summer 2025–2026",
+        "tags": [
+            "#Award",
+            "#Thesis",
+            "#MedicalImaging",
+            "#VLM"
+        ],
+        "shortContent": "Received the AIUB Best Thesis Poster Award (Summer 2025–2026) in the AI/ML in Medical Imaging category.",
+        "fullContent": "<p><strong>AIUB Best Thesis Poster Award — AI/ML in Medical Imaging</strong>.</p><p>Our thesis poster on mitigating hallucination in vision-language models for gastrointestinal endoscopy via classifier grounded re-prompting won the Best Thesis Poster Award for Summer 2025–2026.</p>",
+        "thumbnail": "Resources/news-thesis-poster-award.webp",
+        "image": null,
+        "links": [
+            {
+                "text": "Details",
+                "url": "research.html#cgr-thesis"
+            }
+        ]
+    },
+    {
+        "id": "elite-ra",
+        "title": "Joined Elite Research Lab as Research Assistant",
+        "meta": "Elite Research Lab PLC, Queens, NY, USA (Remote) | Apr 2026",
+        "tags": [
+            "#ResearchAssistant",
+            "#PCOS",
+            "#DatasetAudit",
+            "#MultimodalAI"
+        ],
+        "shortContent": "Joined Elite Research Lab as a remote Research Assistant under Md Kishor Morol, working on PCOS dataset auditing and multimodal detection.",
+        "fullContent": "<p><strong>Research Assistant — Elite Research Lab PLC</strong>.</p><p>Joined in April 2026 under the supervision of Md Kishor Morol. I audit public PCOS tabular and image datasets for diagnostic leakage, duplication, and shortcut learning, and develop a multimodal pipeline that integrates ultrasound images with patient-matched clinical data. I am also a member of the lab project <em>J2 Computers and Education: Artificial Intelligence</em> (Team 2).</p>",
+        "thumbnail": "Resources/elite-thumb.webp",
+        "image": "Resources/elite.webp",
+        "links": [
+            {
+                "text": "Lab profile",
+                "url": "Resources/elite.webp"
+            },
+            {
+                "text": "Details",
+                "url": "research.html#pcos-multimodal"
+            }
+        ]
+    },
+    {
+        "id": "nasa-space-apps",
+        "title": "NASA International Space Apps Challenge 2025: Local Volunteer",
+        "meta": "NASA International Space Apps Challenge | 4–5 Oct 2025",
+        "tags": [
+            "#Volunteer",
+            "#NASA",
+            "#Hackathon"
+        ],
+        "shortContent": "Supported event coordination and assisted participants during the global NASA hackathon.",
+        "fullContent": "<p><strong>Local Volunteer — NASA International Space Apps Challenge 2025</strong>.</p><p>Supported event coordination and assisted participants during the global hackathon, held on 4–5 October 2025, and received a Local Volunteer certificate from the NASA International Space Apps Challenge.</p>",
+        "thumbnail": "Resources/nasa.webp",
+        "image": "Resources/nasa.webp",
+        "links": [
+            {
+                "text": "Certificate",
+                "url": "Resources/nasa.webp"
+            }
+        ]
+    },
+    {
+        "id": "gp-academy",
+        "title": "Certificate of Excellence: Communicate with Confidence",
+        "meta": "Grameenphone Academy | Oct 2025",
+        "tags": [
+            "#Certificate",
+            "#Communication",
+            "#Grameenphone"
+        ],
+        "shortContent": "Received a Certificate of Excellence from Grameenphone Academy for the Communicate with Confidence course.",
+        "fullContent": "<p><strong>Communicate with Confidence — Grameenphone Academy</strong>.</p><p>Certificate of Excellence, October 2025.</p>",
+        "thumbnail": "Resources/gpacademy.webp",
+        "image": "Resources/gpacademy.webp",
+        "links": [
+            {
+                "text": "Certificate",
+                "url": "Resources/gpacademy.webp"
+            }
+        ]
+    },
+    {
+        "id": "research-writing",
+        "title": "Attended From Idea to Paper: A Guided Research Writing Workshop",
+        "meta": "AIUB Research and Development Club | 21 Aug 2025",
+        "tags": [
+            "#ResearchWriting",
+            "#Workshop",
+            "#AIUB"
+        ],
+        "shortContent": "Participated in a guided research writing workshop organized by the AIUB Research and Development Club.",
+        "fullContent": "<p><strong>From Idea to Paper: A Guided Research Writing Workshop</strong>.</p><p>Certificate of Participation from the AIUB Research and Development Club, 21 August 2025.</p>",
+        "thumbnail": "Resources/researchwriting.webp",
+        "image": "Resources/researchwriting.webp",
+        "links": [
+            {
+                "text": "Certificate",
+                "url": "Resources/researchwriting.webp"
+            }
+        ]
+    },
+    {
+        "id": "mos-volunteer",
+        "title": "Volunteer Recognition: Microsoft Office Specialist Bangladesh Championship",
+        "meta": "vTutor · Certiport | 2025",
+        "tags": [
+            "#Volunteer",
+            "#Microsoft",
+            "#Championship"
+        ],
+        "shortContent": "Recognized for volunteering at the national-level vTutor Microsoft Office Specialist Bangladesh Championship 2025.",
+        "fullContent": "<p><strong>vTutor Microsoft Office Specialist Bangladesh Championship 2025</strong>.</p><p>Assisted with competition logistics and participant coordination at the national-level championship, and received a volunteer recognition certificate.</p>",
+        "thumbnail": "Resources/mos.webp",
+        "image": "Resources/mos.webp",
+        "links": [
+            {
+                "text": "Certificate",
+                "url": "Resources/mos.webp"
+            }
+        ]
+    },
+    {
+        "id": "computer-club",
+        "title": "Assistant General Secretary (Public Relations), AIUB Computer Club",
+        "meta": "AIUB Computer Club | 2023 – 2026",
+        "tags": [
+            "#Leadership",
+            "#AIUBComputerClub",
+            "#Events"
+        ],
+        "shortContent": "Organized workshops, seminars, industry visits, contests and gaming events as part of the AIUB Computer Club executive committee.",
+        "fullContent": "<p><strong>Assistant General Secretary, Public Relations — AIUB Computer Club</strong>.</p><p>Organized and supported events including <em>From Code to Cloud: Practical DevOps with AWS</em> (with Cloudly Infotech), GITAI Campusverse, AIUB Cyber Gaming Fest 2025, AIUB Programming Contest 2024, industry visits to Augmedix Bangladesh and Brain Station 23, the Cybersecurity and Social Awareness Event 2025, and the YUNet International Youth Upskill Summit 2025, where the club received the Certificate of Best Collaborator Club.</p>",
+        "thumbnail": "Resources/club.webp",
+        "image": "Resources/club.webp",
+        "links": [
+            {
+                "text": "Details",
+                "url": "Experience.html#leadership"
+            }
+        ]
+    },
+    {
+        "id": "code-to-cloud",
+        "title": "From Code to Cloud: Practical DevOps with AWS",
+        "meta": "AIUB Computer Club × Cloudly Infotech Limited",
+        "tags": [
+            "#DevOps",
+            "#AWS",
+            "#Workshop"
+        ],
+        "shortContent": "Organized, and took part in, a hands-on workshop on DevOps practices and AWS cloud technologies.",
+        "fullContent": "<p><strong>From Code to Cloud: Practical DevOps with AWS</strong>.</p><p>Organized this hands-on workshop with Cloudly Infotech Limited as part of the AIUB Computer Club, and received a Certificate of Participation.</p>",
+        "thumbnail": "Resources/codetocloud.webp",
+        "image": "Resources/codetocloud.webp",
+        "links": [
+            {
+                "text": "Certificate",
+                "url": "Resources/codetocloud.webp"
+            }
+        ]
+    },
+    {
+        "id": "deans-list",
+        "title": "Award: Dean's List Honors (Six Recognitions)",
+        "meta": "AIUB, Faculty of Science and Technology",
+        "tags": [
+            "#Award",
+            "#DeansList",
+            "#AcademicExcellence"
+        ],
+        "shortContent": "Received six Dean's List recognitions from the Faculty of Science and Technology at AIUB.",
+        "fullContent": "<p><strong>Dean's List Honors</strong>.</p><p>Six Dean's List recognitions during the B.Sc. in Computer Science and Engineering at AIUB. Certificates for three of them are linked below.</p>",
+        "thumbnail": "Resources/deans1.webp",
+        "image": "Resources/deans1.webp",
+        "links": [
+            {
+                "text": "Fall 2023-24",
+                "url": "Resources/deans1.webp"
+            },
+            {
+                "text": "Spring 2023-24",
+                "url": "Resources/deans2.webp"
+            },
+            {
+                "text": "Fall 2024-25",
+                "url": "Resources/deans3.webp"
+            }
+        ]
+    },
+    {
+        "id": "programming-contest",
+        "title": "Certificate of Appreciation: Intra AIUB Programming Contest",
+        "meta": "AIUB Department of Computer Science | 2024",
+        "tags": [
+            "#ProgrammingContest",
+            "#Organizer",
+            "#AIUB"
+        ],
+        "shortContent": "Recognized for outstanding performance and valuable contribution to organizing the Intra AIUB Programming Contest 2024.",
+        "fullContent": "<p><strong>Intra AIUB Programming Contest 2024</strong>.</p><p>Organized the contest as a member of the AIUB Computer Club organizing team and received a Certificate of Appreciation.</p>",
+        "thumbnail": "Resources/contest.webp",
+        "image": "Resources/contest.webp",
+        "links": [
+            {
+                "text": "Certificate",
+                "url": "Resources/contest.webp"
+            }
+        ]
+    },
+    {
+        "id": "augmedix",
+        "title": "Campus Ambassador, Augmedix Bangladesh",
+        "meta": "Augmedix Bangladesh | 2024 – 2026",
+        "tags": [
+            "#CampusAmbassador",
+            "#Industry",
+            "#TalentHunt"
+        ],
+        "shortContent": "Organized Talent Hunt 2025 (AIUB × Augmedix) and coordinated industry visits for AIUB students.",
+        "fullContent": "<p><strong>Campus Ambassador — Augmedix Bangladesh</strong>.</p><p>Organized Talent Hunt 2025 (AIUB × Augmedix) and coordinated industry visits for AIUB students. Received the Campus Ambassador certificate and crest on completing the tenure.</p>",
+        "thumbnail": "Resources/augmedix-thumb.webp",
+        "image": "Resources/augmedix.webp",
+        "links": [
+            {
+                "text": "Photo",
+                "url": "Resources/augmedix.webp"
+            }
+        ]
+    },
+    {
+        "id": "dexterity",
+        "title": "Dexterity 2.0: Intra-AIUB Case Competition",
+        "meta": "AIUB Business Club | 3 Aug 2023",
+        "tags": [
+            "#CaseCompetition",
+            "#Business",
+            "#AIUB"
+        ],
+        "shortContent": "Participated in Dexterity 2.0, an intra-AIUB case competition organized by the AIUB Business Club.",
+        "fullContent": "<p><strong>Dexterity 2.0 — Intra-AIUB Case Competition</strong>.</p><p>Certificate of Participation (team CSE Tech Geek), AIUB Business Club, August 2023.</p>",
+        "thumbnail": "Resources/dexterity.webp",
+        "image": "Resources/dexterity.webp",
+        "links": [
+            {
+                "text": "Certificate",
+                "url": "Resources/dexterity.webp"
+            }
+        ]
+    },
+    {
+        "id": "science-poster",
+        "title": "Certificate of Appreciation: Science Poster Contest",
+        "meta": "AIUB Department of Physics | Spring 2022–2023",
+        "tags": [
+            "#Poster",
+            "#Science",
+            "#AIUB"
+        ],
+        "shortContent": "Recognized for excellent performance in the Science Poster Contest organized by the AIUB Department of Physics.",
+        "fullContent": "<p><strong>Science Poster Contest, Spring 2022–2023</strong>.</p><p>Certificate of Appreciation for excellent performance, Department of Physics, Faculty of Science and Technology, AIUB.</p>",
+        "thumbnail": "Resources/sciposter.webp",
+        "image": "Resources/sciposter.webp",
+        "links": [
+            {
+                "text": "Certificate",
+                "url": "Resources/sciposter.webp"
+            }
+        ]
+    },
+    {
+        "id": "discovering-bangladesh",
+        "title": "Discovering Bangladesh Through the Lens of Posters",
+        "meta": "AIUB Department of Social Science",
+        "tags": [
+            "#Poster",
+            "#BangladeshStudies",
+            "#AIUB"
+        ],
+        "shortContent": "Participated in the poster competition of the Bangladesh Studies course, Department of Social Science.",
+        "fullContent": "<p><strong>Discovering Bangladesh Through the Lens of Posters</strong>.</p><p>Certificate of Participation, Department of Social Science, Faculty of Arts and Social Sciences, AIUB.</p>",
+        "thumbnail": "Resources/bdposter.webp",
+        "image": "Resources/bdposter.webp",
+        "links": [
+            {
+                "text": "Certificate",
+                "url": "Resources/bdposter.webp"
+            }
+        ]
+    },
+    {
+        "id": "ignite",
+        "title": "Ignite: The Voice of Change",
+        "meta": "AIUB English Club",
+        "tags": [
+            "#PublicSpeaking",
+            "#EnglishClub",
+            "#AIUB"
+        ],
+        "shortContent": "Participated in Ignite: The Voice of Change, organized by the AIUB English Club.",
+        "fullContent": "<p><strong>Ignite: The Voice of Change</strong>.</p><p>Certificate of Participation from the AIUB English Club.</p>",
+        "thumbnail": "Resources/ignite.webp",
+        "image": "Resources/ignite.webp",
+        "links": [
+            {
+                "text": "Certificate",
+                "url": "Resources/ignite.webp"
+            }
+        ]
+    },
+    {
+        "id": "bsc-start",
+        "title": "Started B.Sc. in CSE at AIUB with a Merit Scholarship",
+        "meta": "American International University-Bangladesh | Jan 2023",
+        "tags": [
+            "#Undergraduate",
+            "#Scholarship",
+            "#CSE"
+        ],
+        "shortContent": "Began the B.Sc. in Computer Science and Engineering at AIUB with a merit-based scholarship of up to 60%.",
+        "fullContent": "<p><strong>B.Sc. in Computer Science and Engineering — AIUB</strong>.</p><p>Started the undergraduate program in January 2023 with a merit-based scholarship of up to 60%.</p>",
+        "thumbnail": "Resources/news-bsc-start.webp",
+        "image": null,
+        "links": [
+            {
+                "text": "Website",
+                "url": "https://www.aiub.edu/"
+            }
+        ]
+    },
+    {
+        "id": "digital-marketing",
+        "title": "Certificate of Achievement: Digital Marketing Workshop",
+        "meta": "UY LAB | Nov 2022",
+        "tags": [
+            "#Certificate",
+            "#DigitalMarketing"
+        ],
+        "shortContent": "Completed the UY LAB Digital Marketing Workshop with a Certificate of Achievement.",
+        "fullContent": "<p><strong>Digital Marketing Workshop — UY LAB</strong>.</p><p>Certificate of Achievement, November 2022.</p>",
+        "thumbnail": "Resources/digitalmkt.webp",
+        "image": "Resources/digitalmkt.webp",
+        "links": [
+            {
+                "text": "Certificate",
+                "url": "Resources/digitalmkt.webp"
+            }
+        ]
+    },
+    {
+        "id": "hsc",
+        "title": "Higher Secondary Certificate: GPA 5.00/5.00",
+        "meta": "Rohanpur Yusuf Ali Government College, Nawabganj | 2021",
+        "tags": [
+            "#HSC",
+            "#AcademicExcellence"
+        ],
+        "shortContent": "Completed the Higher Secondary Certificate with a perfect GPA of 5.00/5.00.",
+        "fullContent": "<p><strong>Higher Secondary Certificate (HSC) Examination 2021 — Science</strong>.</p><p>Rohanpur Yusuf Ali Government College, Nawabganj, under the Board of Intermediate and Secondary Education, Rajshahi. GPA 5.00/5.00, with A+ in every subject (Bangla, English, ICT, Physics, Chemistry, Higher Mathematics, and Biology as the additional subject). Results published on 13 February 2022.</p>",
+        "thumbnail": "Resources/hsc-thumb.webp",
+        "image": "Resources/hsc.webp",
+        "links": [
+            {
+                "text": "Transcript",
+                "url": "Resources/hsc.webp"
+            }
+        ]
+    },
+    {
+        "id": "graphic-design",
+        "title": "Certificate of Achievement: Graphic Design Workshop",
+        "meta": "UY LAB | Nov 2019",
+        "tags": [
+            "#Certificate",
+            "#GraphicDesign"
+        ],
+        "shortContent": "Completed the UY LAB Graphic Design Workshop with a Certificate of Achievement.",
+        "fullContent": "<p><strong>Graphic Design Workshop — UY LAB</strong>.</p><p>Certificate of Achievement, November 2019.</p>",
+        "thumbnail": "Resources/graphic.webp",
+        "image": "Resources/graphic.webp",
+        "links": [
+            {
+                "text": "Certificate",
+                "url": "Resources/graphic.webp"
+            }
+        ]
+    },
+    {
+        "id": "masterclass",
+        "title": "Communication Masterclass by Ayman Sadiq",
+        "meta": "Mentors' Skills | Apr 2019",
+        "tags": [
+            "#Certificate",
+            "#Communication"
+        ],
+        "shortContent": "Completed the Communication Masterclass by Ayman Sadiq at Mentors' Skills.",
+        "fullContent": "<p><strong>Communication Masterclass — Mentors' Skills</strong>.</p><p>Certificate of Course Completion, April 2019.</p>",
+        "thumbnail": "Resources/masterclass.webp",
+        "image": "Resources/masterclass.webp",
+        "links": [
+            {
+                "text": "Certificate",
+                "url": "Resources/masterclass.webp"
+            }
+        ]
+    },
+    {
+        "id": "ssc",
+        "title": "Secondary School Certificate: GPA 5.00/5.00",
+        "meta": "Rohanpur Rabeya Girls' High School, Nawabganj | 2019",
+        "tags": [
+            "#SSC",
+            "#AcademicExcellence"
+        ],
+        "shortContent": "Completed the Secondary School Certificate with a perfect GPA of 5.00/5.00.",
+        "fullContent": "<p><strong>Secondary School Certificate (SSC) Examination 2019 — Science</strong>.</p><p>Rohanpur Rabeya Girls' High School, Nawabganj, under the Board of Intermediate and Secondary Education, Rajshahi. GPA 5.00/5.00. Results published on 6 May 2019.</p>",
+        "thumbnail": "Resources/ssc-thumb.webp",
+        "image": "Resources/ssc.webp",
+        "links": [
+            {
+                "text": "Transcript",
+                "url": "Resources/ssc.webp"
+            }
+        ]
+    }
+];
+
+        const container = document.getElementById('news-feed');
+        const linkHTML = (links, stop) => links.map(l =>
+            `<a href="${l.url}" target="_blank" rel="noopener"${stop ? ' onclick="event.stopPropagation()"' : ''}>${l.text}</a>`).join('');
+
+        articles.forEach((article, index) => {
+            const div = document.createElement('div');
+            div.className = 'news-article';
+            div.id = article.id;
+            div.tabIndex = 0;
+            div.setAttribute('role', 'button');
+            div.setAttribute('aria-label', article.title + ' — open details');
+            div.onclick = () => openModal(index);
+            div.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal(index); } };
+            div.innerHTML = `
+        <div class="news-thumbnail-container">
+            <img src="${article.thumbnail}" alt="" class="news-thumbnail" loading="lazy">
+        </div>
+        <div class="news-content">
+            <h2>${article.title}</h2>
+            <div class="article-meta">${article.meta}</div>
+            <div class="article-tags">${article.tags.map(tag => `<span class="tag">${tag}</span>`).join('')}</div>
+            <p>${article.shortContent}</p>
+            <div class="article-links">${linkHTML(article.links, true)}</div>
+        </div>`;
+            container.appendChild(div);
+        });
+
+        let lastFocus = null;
+        function openModal(index) {
+            const a = articles[index];
+            lastFocus = document.activeElement;
+            document.getElementById('modal-title').innerText = a.title;
+            document.getElementById('modal-meta').innerText = a.meta;
+            document.getElementById('modal-tags').innerHTML = a.tags.map(tag => `<span class="tag">${tag}</span>`).join('');
+            document.getElementById('modal-content').innerHTML =
+                (a.image ? `<img src="${a.image}" alt="" class="modal-image">` : '') + a.fullContent;
+            document.getElementById('modal-links').innerHTML = linkHTML(a.links, false);
+            document.getElementById('news-modal').style.display = 'block';
+            document.querySelector('.close-btn').focus();
+            history.replaceState(null, '', '#' + a.id);
+        }
+
+        function closeModal() {
+            document.getElementById('news-modal').style.display = 'none';
+            history.replaceState(null, '', location.pathname);
+            if (lastFocus) lastFocus.focus();
+        }
+
+        window.onclick = e => { if (e.target === document.getElementById('news-modal')) closeModal(); };
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape' && document.getElementById('news-modal').style.display === 'block') closeModal();
+        });
+        document.querySelector('.close-btn').onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') closeModal(); };
+
+        // Links from the sidebar highlights (news.html#id) open that item directly.
+        function openFromHash() {
+            const i = articles.findIndex(a => '#' + a.id === location.hash);
+            if (i >= 0) { document.getElementById(articles[i].id).scrollIntoView(); openModal(i); }
+        }
+        window.addEventListener('hashchange', openFromHash);
+        openFromHash();
+    </script>
+</body>
+</html>
